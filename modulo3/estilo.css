@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: #1f2937;
+  background-color: #f9fafb;
+  margin: 0;
+}
+
+header {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  padding: 16px 24px;
+}
+
+nav a {
+  color: #ffffff;
+  margin-right: 16px;
+}
+
+main {
+  max-width: 720px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.destaque {
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 16px;
+}
