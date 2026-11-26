@@ -38,3 +38,15 @@ body.escuro {
 .oculto {
   display: none;
 }
+
+body.escuro .destaque {
+    background-color: #1f2937;
+    color: #f9fafb;
+    border-color: #374151;
+}
+
+body.escuro h1,
+body.escuro h2,
+body.escuro p {
+    color: #f9fafb;
+}
